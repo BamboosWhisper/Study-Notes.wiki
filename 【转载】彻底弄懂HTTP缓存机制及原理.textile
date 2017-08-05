@@ -1,6 +1,4 @@
 <div id="topics">
-	<div class = "post">
-		<h1 class = "postTitle">
 			<a id="cb_post_title_url" class="postTitle2" href="http://www.cnblogs.com/chenqf/p/6386163.html">彻底弄懂HTTP缓存机制及原理</a>
 		</h1>
 		<div class="clear"></div>
